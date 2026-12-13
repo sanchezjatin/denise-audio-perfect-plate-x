@@ -69,3 +69,4 @@ Rescan your plugin folder in the DAW, and check that the VST3 landed in the stan
 Denise Audio and Perfect Plate X are trademarks of their respective owner. This page is an unofficial quick-start guide and is not affiliated with or endorsed by the vendor.
 
 <!-- m:edb370dbfa -->
+
